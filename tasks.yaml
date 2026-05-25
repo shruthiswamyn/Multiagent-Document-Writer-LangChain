@@ -1,0 +1,20 @@
+research_task:
+  description: >
+    Conduct background research about {topic} using OpenAI GPT
+  expected_output: >
+    A concise, objective summary of the product/tool/feature
+  agent: researcher
+
+task_breaking_task:
+  description: >
+    Break down the user query into minimal actionable steps
+  expected_output: >
+    A numbered list of steps with brief descriptions
+  agent: task_breaker
+
+writing_task:
+  description: >
+    Write a comprehensive technical guide in Markdown format
+  expected_output: >
+    A structured guide with introduction, steps, and conclusion
+  agent: writer_agent
